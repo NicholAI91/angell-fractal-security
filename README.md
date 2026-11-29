@@ -1,4 +1,4 @@
-# ⬡ Angell Fractal Security Architecture
+# Angell Fractal Security Architecture
 
 **Cybersecurity through mathematics, not machine learning.**
 
