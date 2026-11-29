@@ -4,10 +4,6 @@
 
 A network traffic classification framework using Julia set dynamics (z² + c) where malicious inputs inherently expose themselves by escaping to infinity. No training data. No model inference. No adversarial vulnerability. Pure mathematics.
 
-**Author:** Nicholas Reid Angell  
-**License:** Apache 2.0  
-**Zenodo DOI:** [10.5281/zenodo.17927124](https://doi.org/10.5281/zenodo.17927124)
-
 ---
 
 ## The Core Insight
